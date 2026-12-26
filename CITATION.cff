@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this codebase, OpenCV2X patches, or protocols in your research, please cite it using the metadata below."
+type: software
+title: "KeepSplit: Feedback-Guided Semipersistent Scheduling for Congested C-V2X Mode 4"
+version: "1.0.0"
+date-released: "2026-12-27"
+license: MIT
+repository-code: "https://github.com/berkesule/KeepSplit"
+url: "https://berkesule.github.io/KeepSplit/"
+authors:
+  - family-names: "Süle"
+    given-names: "Berke Bünyamin"
+keywords:
+  - C-V2X
+  - Mode 4
+  - sidelink
+  - semipersistent scheduling
+  - half-duplex lock
+  - congestion control
+  - OpenCV2X
+preferred-citation:
+  type: article
+  title: "KeepSplit: Feedback-Guided Semipersistent Scheduling for Congested C-V2X Mode 4"
+  authors:
+    - family-names: "Süle"
+      given-names: "Berke Bünyamin"
+  year: 2026
+  journal: "Manuscript under preparation"

@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KeepSplit — Feedback-Guided Semipersistent Scheduling for Congested C-V2X Mode 4</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#"><span>C-V2X</span> KeepSplit</a>
+    <div class="nav-links">
+      <a href="#overview">Overview</a>
+      <a href="#method">Method</a>
+      <a href="#results">Results</a>
+      <a href="#gallery">Figures</a>
+      <a href="#reproduce">Reproduce</a>
+      <a href="#bibtex">BibTeX</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container">
+    <span class="kicker">C-V2X Mode 4 Sidelink Resource Scheduling</span>
+    <h1>KeepSplit: Feedback-Guided Semipersistent Scheduling for Congested C-V2X Mode 4</h1>
+    <p class="subtitle">Using neighbor reception bitmaps for feedback-guided resource retention (<strong>Keep</strong>), breaking mutually deaf same-slot pairs (<strong>Split</strong>), and addressing congestion control across seven full-simulator OpenCV2X campaigns.</p>
+    <div class="author">
+      <a href="https://github.com/berkesule" style="color:inherit;text-decoration:none;">Berke Bünyamin Süle</a>
+      <small>Open-Source Code, Pre-Registered Protocols &amp; Reproducible Benchmarks (Manuscript Forthcoming)</small>
+    </div>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://github.com/berkesule/KeepSplit">Code &amp; Protocols</a>
+      <span class="btn btn-muted">Paper (Coming Soon)</span>
+      <a class="btn btn-secondary" href="#results">Interactive Results</a>
+      <a class="btn btn-secondary" href="#reproduce">Quick Verify</a>
+      <a class="btn btn-secondary" href="#bibtex">BibTeX</a>
+    </div>
+    <div class="hero-card">
+      <img src="assets/hero-keepsplit.png" alt="Keep & Split Hero Overview" onclick="openLightbox(this.src)">
+      <div class="hero-caption">
+        <strong>Overview:</strong> (1) <em>Keep</em> retains well-performing resources when &ge;95% of neighbor reports within 300 m are positive. (2) Retention alone stretches mutually deaf <em>half-duplex locks</em> 6&ndash;7&times;. (3) <em>Split</em> breaks locked pairs using the same 32 B CAM feedback field, and occupancy-based power control (<em>+P</em>) achieves +15.77 pp PRR gains under ETSI DCC.
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <div class="kpi-grid">
+    <div class="kpi">
+      <div class="kpi-val">+4.67 pp</div>
+      <div class="kpi-lbl">Dense PRR Gain (Keep)</div>
+      <div class="kpi-sub">93.23% &rarr; 97.91% (+5.30 vs Fixed)</div>
+    </div>
+    <div class="kpi teal">
+      <div class="kpi-val">99.91%</div>
+      <div class="kpi-lbl">Sparse Complete Awareness</div>
+      <div class="kpi-sub">Split raises from 56.27% (lock: 0.4%)</div>
+    </div>
+    <div class="kpi verm">
+      <div class="kpi-val">+15.77 pp</div>
+      <div class="kpi-lbl">Gain Under ETSI DCC (+P)</div>
+      <div class="kpi-sub">S 76.61% &rarr; Keep+P 92.38% (0&ndash;300&nbsp;m)</div>
+    </div>
+    <div class="kpi navy">
+      <div class="kpi-val">+7.42 pp</div>
+      <div class="kpi-lbl">50% Partial Deployment</div>
+      <div class="kpi-sub">Equipped gain (+1.90 pp unequipped)</div>
+    </div>
+  </div>
+
+  <section id="overview" class="block">
+    <h2 class="section-title">Abstract &amp; Motivation</h2>
+    <div class="lead-text">
+      <p>In C-V2X Mode 4 sensing-based semipersistent scheduling (SB-SPS), a vehicle whose reselection counter expires may abandon a clean resource that serves its neighbors well or retain a colliding one and sustain a reception outage. We investigate whether neighbor resource-level reception bitmaps can guide this ordinary-expiry decision.</p>
+      <p><strong>Keep</strong> retains the current resource whenever at least 95% of valid neighbor reports from within 300 m are positive, raising dense highway 0&ndash;300 m PRR by <strong>4.67 pp</strong> over a baseline combining resource feedback and lookahead (WSLA99) and by <strong>5.30 pp</strong> over a blind control (<em>Fixed</em>) that retains equally often without consulting the reports. We then derive an analytical <strong>half-duplex lock model</strong> explaining Keep's principal trade-off: retention stretches locks between same-slot neighbors 6&ndash;7&times; without changing their share. <strong>Split</strong> detects such pairs inside the existing bitmaps, raising sparse complete awareness from 56.3% to 99.9% while costing 0.99 pp PRR in dense traffic. Under ETSI congestion control (DCC), pairing Keep with occupancy-based power reduction yields <strong>+15.77 pp</strong> within 300 m (at the cost of 300&ndash;500 m range). With all feedback serialized into a 32 B CAM field, Keep outperforms EB-PRS by 5.25 pp in dense traffic, and under 50% partial deployment (MIX50) equipped senders gain 7.42 pp (dense) and 6.50 pp (sparse).</p>
+    </div>
+  </section>
+
+  <section id="method" class="block">
+    <h2 class="section-title">Mechanism &amp; Analytical Half-Duplex Lock Model</h2>
+    <div class="media-card">
+      <img src="assets/workflow-keepsplit.png" alt="Keep & Split Mechanism Workflow" onclick="openLightbox(this.src)">
+      <div class="media-cap">
+        <strong>Scheduler Pipeline:</strong> Serialized 32 B neighbor bitmaps (100-slot reception + CBR + next slot) feed the Keep retention test, Split deaf-pair detector, final conflict check, and optional DCC power-reduction layer (23 &rarr; 14 dBm).
+      </div>
+    </div>
+    <div class="callout-grid">
+      <div class="callout">
+        <h4>Half-Duplex Lock Share</h4>
+        <p>In steady state, locked share follows <strong>f &approx; N&pi; r<sub>g</sub> / r<sub>&ell;</sub></strong>. Retention lowers both r<sub>g</sub> and r<sub>&ell;</sub> proportionally, leaving share unchanged (~55&ndash;59%) while stretching lock length <strong>E[L] &approx; 1/(2r<sub>&ell;</sub>)</strong> by 6&ndash;7&times;.</p>
+      </div>
+      <div class="callout" style="border-left-color: var(--teal);">
+        <h4>Why Split Works</h4>
+        <p>Split increases the lock-release ratio <strong>r<sub>&ell;</sub>/r<sub>g</sub></strong> to <strong>2.19</strong> (dense) and <strong>22.27</strong> (sparse) while lowering collision probability &pi;, reducing locked share to <strong>17.7%</strong> (dense) and <strong>0.4%</strong> (sparse).</p>
+      </div>
+      <div class="callout" style="border-left-color: var(--verm);">
+        <h4>32 B Serialized Field</h4>
+        <p>Fits inside a 361 B CAM (+17 B L2 = 378 B &le; 389 B block at 3GPP 20 RB MCS 9), carrying type (2b), CBR (8b), 100-slot 5-state report (233b), and next resource (9b) decoded strictly with the TB.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="results" class="block">
+    <h2 class="section-title">Interactive Results Across All 7 Campaigns</h2>
+    <div class="tabs-bar">
+      <button class="tab-btn active" onclick="showTab(event, 't-c2')">Campaign 2 &amp; Control</button>
+      <button class="tab-btn" onclick="showTab(event, 't-split')">Traffic Diversity &amp; Split</button>
+      <button class="tab-btn" onclick="showTab(event, 't-dcc')">DCC + Power Rule</button>
+      <button class="tab-btn" onclick="showTab(event, 't-ebprs')">Serialized vs. EB-PRS</button>
+      <button class="tab-btn" onclick="showTab(event, 't-mix50')">Partial Deployment (MIX50)</button>
+    </div>
+
+    <div id="t-c2" class="tab-panel active">
+      <h3>Campaign 2 (Dense 193 veh/km, Seeds 841&ndash;845) &amp; Blind Retention Control</h3>
+      <p class="tab-note">Keep beats WSLA99 by +4.67 pp and beats <em>Fixed</em> (matched retention probability 0.913 ignoring reports) by +5.30 pp, proving gains come from feedback quality rather than persistence alone.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Comparison</th><th>Metric (0&ndash;300 m)</th><th class="num">Mean Diff (pp)</th><th class="num">Confidence Interval</th><th>Decision</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Keep &minus; WSLA99</strong> (Primary)</td><td>PRR (97.91% vs 93.23%)</td><td class="num"><strong>+4.67</strong></td><td class="num">[+4.36, +4.99] (97.5%)</td><td><span class="badge-pass">Target Met</span></td></tr>
+            <tr><td><strong>Keep &minus; Fixed</strong> (Control, p=0.913)</td><td>PRR (97.91% vs 92.61%)</td><td class="num"><strong>+5.30</strong></td><td class="num">[+4.10, +6.50] (95%)</td><td><span class="badge-pass">Target Met</span></td></tr>
+            <tr><td>Fixed &minus; WSLA99</td><td>PRR (blind retention)</td><td class="num">&minus;0.62</td><td class="num">[&minus;2.05, +0.80] (95%)</td><td><span class="badge-warn">No Gain</span></td></tr>
+            <tr><td>Keep &minus; WSLA99 (Campaign 1 ref: WSLA &minus; S)</td><td>WSLA &minus; S (Seeds 801&ndash;805)</td><td class="num">+7.22</td><td class="num">[+6.39, +8.05] (98.33%)</td><td><span class="badge-pass">Confirmed</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div id="t-split" class="tab-panel">
+      <h3>Ten New Traffic Patterns (Dense &amp; Sparse) &amp; Split Lock Breaking</h3>
+      <p class="tab-note">Keep's PRR gain recurs across 10 heterogeneous-speed patterns, but sparse complete awareness drops by &minus;22.42 pp due to half-duplex locks. Split resolves this completely in sparse traffic (99.91%) and trades 0.99 pp PRR in dense traffic.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Traffic &amp; Comparison</th><th>Metric</th><th class="num">Diff (pp)</th><th class="num">Interval</th><th>Criterion</th></tr></thead>
+          <tbody>
+            <tr><td>Dense: Keep &minus; WSLA99</td><td>PRR 0&ndash;300 m</td><td class="num"><strong>+4.62</strong></td><td class="num">[+4.17, +5.07] (97.5%)</td><td><span class="badge-pass">Met</span></td></tr>
+            <tr><td>Sparse: Keep &minus; WSLA99</td><td>PRR 0&ndash;300 m</td><td class="num"><strong>+0.94</strong></td><td class="num">[+0.50, +1.37] (97.5%)</td><td><span class="badge-pass">Met</span></td></tr>
+            <tr><td>Sparse: <strong>Split &minus; WSLA99</strong></td><td>Complete Awareness (56.3&rarr;99.9%)</td><td class="num"><strong>+21.22</strong></td><td class="num">[+13.74, +28.70] (98.75%)</td><td><span class="badge-pass">Met</span></td></tr>
+            <tr><td>Sparse: <strong>Split &minus; Keep</strong></td><td>PRR Guard (&ge; &minus;0.5)</td><td class="num"><strong>+0.60</strong></td><td class="num">[+0.53, +0.66] (98.75%)</td><td><span class="badge-pass">Met</span></td></tr>
+            <tr><td>Dense: <strong>Split &minus; WSLA99</strong></td><td>Complete Awareness (40.9&rarr;59.8%)</td><td class="num"><strong>+41.97</strong></td><td class="num">[+33.76, +50.18] (98.75%)</td><td><span class="badge-pass">Met</span></td></tr>
+            <tr><td>Dense: Split &minus; Keep</td><td>PRR Guard (&ge; &minus;0.5)</td><td class="num">&minus;0.99</td><td class="num">[&minus;1.53, &minus;0.46] (98.75%)</td><td><span class="badge-warn">Not Met (Honest Cost)</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div id="t-dcc" class="tab-panel">
+      <h3>ETSI Congestion Control On (193 veh/km, Seeds 801&ndash;805) + Power Rule (+P)</h3>
+      <p class="tab-note">Without power reduction, Keep pushes local CBR past the 80% ETSI limit and drops 28.52% of CAMs (&minus;17.94 pp vs S). Adding occupancy-based power reduction (23 &rarr; 14 dBm) completely reverses the deficit within 300 m.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Scheme / Comparison</th><th class="num">PRR 0&ndash;300 m</th><th class="num">PRR 300&ndash;500 m</th><th class="num">Dropped CAMs</th><th class="num">Mean Power</th></tr></thead>
+          <tbody>
+            <tr><td>Standard SB-SPS (S)</td><td class="num">76.61%</td><td class="num">45.69%</td><td class="num">8.34%</td><td class="num">23.0 dBm</td></tr>
+            <tr><td>S + Power Rule (S+P)</td><td class="num">81.94%</td><td class="num">24.57%</td><td class="num">0.00%</td><td class="num">17.7 dBm</td></tr>
+            <tr><td>Keep (constant 23 dBm)</td><td class="num">58.67%</td><td class="num">41.29%</td><td class="num">28.52%</td><td class="num">23.0 dBm</td></tr>
+            <tr><td><strong>Keep + Power Rule (Keep+P)</strong></td><td class="num"><strong>92.38%</strong></td><td class="num">18.70%</td><td class="num">0.08%</td><td class="num">15.2 dBm</td></tr>
+            <tr><td><strong>Split + Power Rule (Split+P)</strong></td><td class="num"><strong>92.81%</strong></td><td class="num">17.93%</td><td class="num">0.18%</td><td class="num">15.0 dBm</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div id="t-ebprs" class="tab-panel">
+      <h3>Serialized 32 B CAM Comparison vs. EB-PRS (45 Full-Simulator Runs)</h3>
+      <p class="tab-note">All schemes serialize feedback into a 32 B CAM field with the own-slot exclusion bugfix active across 15 new traffic patterns.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Setting &amp; Comparison</th><th>Metric</th><th class="num">EB-PRS</th><th class="num">Keep / Split</th><th class="num">Diff &amp; CI</th></tr></thead>
+          <tbody>
+            <tr><td>Sparse, DCC off (<strong>Split &minus; EB-PRS</strong>)</td><td>Complete Awareness</td><td class="num">74.04%</td><td class="num"><strong>98.88%</strong></td><td class="num"><strong>+24.84</strong> [+13.51, +36.17]</td></tr>
+            <tr><td>Dense, DCC off (<strong>Keep &minus; EB-PRS</strong>)</td><td>PRR 0&ndash;300 m</td><td class="num">93.33%</td><td class="num"><strong>98.59%</strong></td><td class="num"><strong>+5.25</strong> [+4.13, +6.38]</td></tr>
+            <tr><td>Dense, DCC + Power (Split+P &minus; EB-PRS+P)</td><td>PRR 0&ndash;300 m</td><td class="num">92.57%</td><td class="num">93.34%</td><td class="num">+0.77 [&minus;1.10, +2.64] (n.s.)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div id="t-mix50" class="tab-panel">
+      <h3>Partial Deployment: MIX50 (50% Split / 50% Standard S, 30 Runs)</h3>
+      <p class="tab-note">Equipped senders achieve strong gains under 50% penetration while dense unequipped senders also benefit significantly. In sparse traffic, all 5 seeds are positive for unequipped senders (+2.96 pp), though the 98.75% CI lower bound (&minus;0.79) did not exclude a &gt;0.5 pp loss.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>ID</th><th>Traffic &amp; Sender Group</th><th class="num">MIX50 &minus; ALL-S (pp)</th><th class="num">98.75% CI</th><th>Pre-Registered Outcome</th></tr></thead>
+          <tbody>
+            <tr><td><strong>P1</strong></td><td>Dense &middot; Unequipped (S)</td><td class="num"><strong>+1.90</strong></td><td class="num">[+0.74, +3.06]</td><td><span class="badge-pass">PASS (No Harm)</span></td></tr>
+            <tr><td><strong>P2</strong></td><td>Sparse &middot; Unequipped (S)</td><td class="num">+2.96</td><td class="num">[&minus;0.79, +6.70]</td><td><span class="badge-warn">Not Met (5/5 seeds &gt; 0)</span></td></tr>
+            <tr><td><strong>P3</strong></td><td>Dense &middot; Equipped (Split)</td><td class="num"><strong>+7.42</strong></td><td class="num">[+6.13, +8.71]</td><td><span class="badge-pass">PASS</span></td></tr>
+            <tr><td><strong>P4</strong></td><td>Sparse &middot; Equipped (Split)</td><td class="num"><strong>+6.50</strong></td><td class="num">[+5.40, +7.59]</td><td><span class="badge-pass">PASS</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="block">
+    <h2 class="section-title">Verified Experimental Figures</h2>
+    <div class="gallery-grid">
+      <div class="media-card">
+        <img src="assets/fig-primary-ci.png" alt="Campaign 2 Paired Confidence Intervals" onclick="openLightbox(this.src)">
+        <div class="media-cap"><strong>Campaign 2 Paired Comparisons:</strong> Keep outperforms both WSLA99 (+4.67 pp) and matched-rate Fixed (+5.30 pp).</div>
+      </div>
+      <div class="media-card">
+        <img src="assets/fig-distance-prr.png" alt="Reception by Distance Band" onclick="openLightbox(this.src)">
+        <div class="media-cap"><strong>Reception by Distance Band:</strong> Largest gains appear at 200&ndash;300 m (84.89% &rarr; 95.61%) and extend beyond 300 m.</div>
+      </div>
+      <div class="media-card">
+        <img src="assets/fig-losses-replay.png" alt="Overlap Loss Replay" onclick="openLightbox(this.src)">
+        <div class="media-cap"><strong>Loss Replay Decomposition:</strong> Keep cuts far-interferer losses from 4.89% to 1.32% and near-interferer losses from 1.33% to 0.27%.</div>
+      </div>
+      <div class="media-card">
+        <img src="assets/fig-cost-cbr-runs.png" alt="CBR and Consecutive Loss Runs" onclick="openLightbox(this.src)">
+        <div class="media-cap"><strong>Channel Load &amp; Outage Tail:</strong> Keep raises central CBR by 8 pp and lowers 10-loss runs (1772 &rarr; 381/10<sup>6</sup>) while lengthening rare locked runs.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reproduce" class="block">
+    <h2 class="section-title">Quick Start &amp; Reproducibility</h2>
+    <div class="code-box">
+      <button class="copy-btn" onclick="copyCode('cmd-block')">Copy</button>
+      <pre id="cmd-block"># 1. Verify all 7 campaign headline metrics &amp; CIs locally (&lt;2 s, no OMNeT++ required):
+pip install -r requirements.txt
+python verify_results.py
+
+# 2. Full-simulator reproduction in Linux/WSL2 (OMNeT++ 5.5.1 / Veins 5.2 / OpenCV2X 1.4.1 / SUMO 1.9.2):
+bash simulation/ebprs-serialized/calistir.sh seri
+bash simulation/partial-deployment/calistir.sh seri</pre>
+    </div>
+  </section>
+
+  <section id="bibtex" class="block">
+    <h2 class="section-title">Citation</h2>
+    <div class="code-box">
+      <button class="copy-btn" onclick="copyCode('bib-block')">Copy BibTeX</button>
+      <pre id="bib-block">@article{sule2026keepsplit,
+  author  = {S{\"u}le, Berke B{\"u}nyamin},
+  title   = {KeepSplit: Feedback-Guided Semipersistent Scheduling for Congested {C-V2X} Mode 4},
+  journal = {Manuscript under preparation},
+  year    = {2026}
+}</pre>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p><strong>KeepSplit &middot; C-V2X Mode 4 Open-Source Benchmark</strong> &mdash; Berke Bünyamin Süle (MIT License). Manuscript files are withheld prior to journal publication.</p>
+</footer>
+
+<div class="lightbox" id="lightbox" onclick="this.classList.remove('open')">
+  <img id="lightbox-img" src="" alt="Expanded Figure">
+</div>
+
+<script>
+function showTab(ev, id) {
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+  ev.target.classList.add('active');
+  document.getElementById(id).classList.add('active');
+}
+function openLightbox(src) {
+  document.getElementById('lightbox-img').src = src;
+  document.getElementById('lightbox').classList.add('open');
+}
+function copyCode(id) {
+  navigator.clipboard.writeText(document.getElementById(id).innerText);
+}
+</script>
+</body>
+</html>

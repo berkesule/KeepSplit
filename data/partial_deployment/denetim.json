@@ -1,0 +1,1373 @@
+{
+  "991": {
+    "ALL-S": {
+      "etiket": {
+        "arac": 352,
+        "donanimli_pay": 1.0,
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "alan": {
+        "sayac": {
+          "dolu": 60716
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "kendi_dilimi": {
+        "secim": 3831,
+        "hata": 0,
+        "gecti": true
+      },
+      "gecti": true
+    },
+    "MIX50": {
+      "etiket": {
+        "arac": 352,
+        "donanimli_pay": 0.5028,
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "alan": {
+        "sayac": {
+          "dolu": 29664,
+          "bos": 31047,
+          "KALEV_donanimli": 2606,
+          "LAEV_donanimli": 2651,
+          "CIFT_donanimli": 1765,
+          "HUYG_donanimli": 2632
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "kendi_dilimi": {
+        "secim": 3863,
+        "hata": 0,
+        "gecti": true
+      },
+      "sayac": {
+        "eb_yeniden_secim": 0,
+        "gonderim": 29664,
+        "duyurulan_plan": 2641,
+        "en_uzak": 196,
+        "farkindalik": 1297,
+        "sci": 0
+      },
+      "hata": 0,
+      "ornek": [],
+      "keep": {
+        "karar": 2606,
+        "hata": 0,
+        "gecti": true
+      },
+      "split": {
+        "sayac": {
+          "secim": 1765,
+          "kal_ama_es_var": 1047,
+          "tasinan": 810,
+          "yer_yok_kalan": 237
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "gecti": true
+    },
+    "ALL-SPLIT": {
+      "etiket": {
+        "arac": 352,
+        "donanimli_pay": 1.0,
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "alan": {
+        "sayac": {
+          "dolu": 60704,
+          "KALEV_donanimli": 5347,
+          "LAEV_donanimli": 5395,
+          "HUYG_donanimli": 5364,
+          "CIFT_donanimli": 2824
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "kendi_dilimi": {
+        "secim": 1599,
+        "hata": 0,
+        "gecti": true
+      },
+      "sayac": {
+        "eb_yeniden_secim": 0,
+        "gonderim": 60704,
+        "duyurulan_plan": 5381,
+        "en_uzak": 198,
+        "farkindalik": 1297,
+        "sci": 0
+      },
+      "hata": 0,
+      "ornek": [],
+      "keep": {
+        "karar": 5347,
+        "hata": 0,
+        "gecti": true
+      },
+      "split": {
+        "sayac": {
+          "secim": 2824,
+          "kal_ama_es_var": 2429,
+          "tasinan": 651,
+          "yer_yok_kalan": 1778
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "gecti": true
+    },
+    "eslesme": {
+      "uretim_ayni": true,
+      "rota_ayni": true
+    },
+    "gecti": true
+  },
+  "992": {
+    "ALL-S": {
+      "etiket": {
+        "arac": 355,
+        "donanimli_pay": 1.0,
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "alan": {
+        "sayac": {
+          "dolu": 61886
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "kendi_dilimi": {
+        "secim": 3871,
+        "hata": 0,
+        "gecti": true
+      },
+      "gecti": true
+    },
+    "MIX50": {
+      "etiket": {
+        "arac": 355,
+        "donanimli_pay": 0.4873,
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "alan": {
+        "sayac": {
+          "dolu": 30201,
+          "bos": 31685,
+          "KALEV_donanimli": 2658,
+          "LAEV_donanimli": 2704,
+          "CIFT_donanimli": 1763,
+          "HUYG_donanimli": 2695
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "kendi_dilimi": {
+        "secim": 3955,
+        "hata": 0,
+        "gecti": true
+      },
+      "sayac": {
+        "eb_yeniden_secim": 0,
+        "gonderim": 30201,
+        "duyurulan_plan": 2697,
+        "en_uzak": 198,
+        "farkindalik": 1428,
+        "sci": 0
+      },
+      "hata": 0,
+      "ornek": [],
+      "keep": {
+        "karar": 2658,
+        "hata": 0,
+        "gecti": true
+      },
+      "split": {
+        "sayac": {
+          "secim": 1763,
+          "kal_ama_es_var": 1005,
+          "tasinan": 752,
+          "yer_yok_kalan": 253
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "gecti": true
+    },
+    "ALL-SPLIT": {
+      "etiket": {
+        "arac": 355,
+        "donanimli_pay": 1.0,
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "alan": {
+        "sayac": {
+          "dolu": 61891,
+          "KALEV_donanimli": 5432,
+          "LAEV_donanimli": 5512,
+          "CIFT_donanimli": 3137,
+          "HUYG_donanimli": 5490
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "kendi_dilimi": {
+        "secim": 1869,
+        "hata": 0,
+        "gecti": true
+      },
+      "sayac": {
+        "eb_yeniden_secim": 0,
+        "gonderim": 61891,
+        "duyurulan_plan": 5500,
+        "en_uzak": 198,
+        "farkindalik": 1428,
+        "sci": 0
+      },
+      "hata": 0,
+      "ornek": [],
+      "keep": {
+        "karar": 5432,
+        "hata": 0,
+        "gecti": true
+      },
+      "split": {
+        "sayac": {
+          "secim": 3137,
+          "kal_ama_es_var": 2564,
+          "tasinan": 661,
+          "yer_yok_kalan": 1903
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "gecti": true
+    },
+    "eslesme": {
+      "uretim_ayni": true,
+      "rota_ayni": true
+    },
+    "gecti": true
+  },
+  "993": {
+    "ALL-S": {
+      "etiket": {
+        "arac": 354,
+        "donanimli_pay": 1.0,
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "alan": {
+        "sayac": {
+          "dolu": 61869
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "kendi_dilimi": {
+        "secim": 3855,
+        "hata": 0,
+        "gecti": true
+      },
+      "gecti": true
+    },
+    "MIX50": {
+      "etiket": {
+        "arac": 354,
+        "donanimli_pay": 0.5282,
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "alan": {
+        "sayac": {
+          "bos": 29679,
+          "dolu": 32186,
+          "CIFT_donanimli": 1978,
+          "LAEV_donanimli": 2918,
+          "HUYG_donanimli": 2902,
+          "KALEV_donanimli": 2848
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "kendi_dilimi": {
+        "secim": 3992,
+        "hata": 0,
+        "gecti": true
+      },
+      "sayac": {
+        "eb_yeniden_secim": 0,
+        "gonderim": 32186,
+        "duyurulan_plan": 2911,
+        "en_uzak": 197,
+        "farkindalik": 1416,
+        "sci": 0
+      },
+      "hata": 0,
+      "ornek": [],
+      "keep": {
+        "karar": 2848,
+        "hata": 0,
+        "gecti": true
+      },
+      "split": {
+        "sayac": {
+          "secim": 1978,
+          "kal_ama_es_var": 1151,
+          "tasinan": 824,
+          "yer_yok_kalan": 327
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "gecti": true
+    },
+    "ALL-SPLIT": {
+      "etiket": {
+        "arac": 354,
+        "donanimli_pay": 1.0,
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "alan": {
+        "sayac": {
+          "dolu": 61863,
+          "KALEV_donanimli": 5496,
+          "LAEV_donanimli": 5543,
+          "CIFT_donanimli": 3190,
+          "HUYG_donanimli": 5505
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "kendi_dilimi": {
+        "secim": 1631,
+        "hata": 0,
+        "gecti": true
+      },
+      "sayac": {
+        "eb_yeniden_secim": 0,
+        "gonderim": 61863,
+        "duyurulan_plan": 5526,
+        "en_uzak": 195,
+        "farkindalik": 1416,
+        "sci": 0
+      },
+      "hata": 0,
+      "ornek": [],
+      "keep": {
+        "karar": 5496,
+        "hata": 0,
+        "gecti": true
+      },
+      "split": {
+        "sayac": {
+          "secim": 3190,
+          "kal_ama_es_var": 2734,
+          "tasinan": 597,
+          "yer_yok_kalan": 2137
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "gecti": true
+    },
+    "eslesme": {
+      "uretim_ayni": true,
+      "rota_ayni": true
+    },
+    "gecti": true
+  },
+  "994": {
+    "ALL-S": {
+      "etiket": {
+        "arac": 363,
+        "donanimli_pay": 1.0,
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "alan": {
+        "sayac": {
+          "dolu": 61994
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "kendi_dilimi": {
+        "secim": 3938,
+        "hata": 0,
+        "gecti": true
+      },
+      "gecti": true
+    },
+    "MIX50": {
+      "etiket": {
+        "arac": 363,
+        "donanimli_pay": 0.5096,
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "alan": {
+        "sayac": {
+          "dolu": 32647,
+          "bos": 29342,
+          "CIFT_donanimli": 1948,
+          "LAEV_donanimli": 2965,
+          "KALEV_donanimli": 2913,
+          "HUYG_donanimli": 2943
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "kendi_dilimi": {
+        "secim": 4036,
+        "hata": 0,
+        "gecti": true
+      },
+      "sayac": {
+        "eb_yeniden_secim": 0,
+        "gonderim": 32647,
+        "duyurulan_plan": 2955,
+        "en_uzak": 196,
+        "farkindalik": 1452,
+        "sci": 0
+      },
+      "hata": 0,
+      "ornek": [],
+      "keep": {
+        "karar": 2913,
+        "hata": 0,
+        "gecti": true
+      },
+      "split": {
+        "sayac": {
+          "secim": 1948,
+          "kal_ama_es_var": 1118,
+          "tasinan": 853,
+          "yer_yok_kalan": 265
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "gecti": true
+    },
+    "ALL-SPLIT": {
+      "etiket": {
+        "arac": 363,
+        "donanimli_pay": 1.0,
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "alan": {
+        "sayac": {
+          "dolu": 61984,
+          "CIFT_donanimli": 2879,
+          "LAEV_donanimli": 5590,
+          "HUYG_donanimli": 5553,
+          "KALEV_donanimli": 5534
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "kendi_dilimi": {
+        "secim": 1668,
+        "hata": 0,
+        "gecti": true
+      },
+      "sayac": {
+        "eb_yeniden_secim": 0,
+        "gonderim": 61984,
+        "duyurulan_plan": 5569,
+        "en_uzak": 196,
+        "farkindalik": 1452,
+        "sci": 0
+      },
+      "hata": 0,
+      "ornek": [],
+      "keep": {
+        "karar": 5534,
+        "hata": 0,
+        "gecti": true
+      },
+      "split": {
+        "sayac": {
+          "secim": 2879,
+          "kal_ama_es_var": 2433,
+          "tasinan": 633,
+          "yer_yok_kalan": 1800
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "gecti": true
+    },
+    "eslesme": {
+      "uretim_ayni": true,
+      "rota_ayni": true
+    },
+    "gecti": true
+  },
+  "995": {
+    "ALL-S": {
+      "etiket": {
+        "arac": 356,
+        "donanimli_pay": 1.0,
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "alan": {
+        "sayac": {
+          "dolu": 61455
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "kendi_dilimi": {
+        "secim": 3862,
+        "hata": 0,
+        "gecti": true
+      },
+      "gecti": true
+    },
+    "MIX50": {
+      "etiket": {
+        "arac": 356,
+        "donanimli_pay": 0.4663,
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "alan": {
+        "sayac": {
+          "bos": 32615,
+          "dolu": 28832,
+          "CIFT_donanimli": 1728,
+          "LAEV_donanimli": 2604,
+          "HUYG_donanimli": 2591,
+          "KALEV_donanimli": 2568
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "kendi_dilimi": {
+        "secim": 3924,
+        "hata": 0,
+        "gecti": true
+      },
+      "sayac": {
+        "eb_yeniden_secim": 0,
+        "gonderim": 28832,
+        "duyurulan_plan": 2596,
+        "en_uzak": 198,
+        "farkindalik": 1433,
+        "sci": 0
+      },
+      "hata": 0,
+      "ornek": [],
+      "keep": {
+        "karar": 2568,
+        "hata": 0,
+        "gecti": true
+      },
+      "split": {
+        "sayac": {
+          "secim": 1728,
+          "kal_ama_es_var": 978,
+          "tasinan": 747,
+          "yer_yok_kalan": 231
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "gecti": true
+    },
+    "ALL-SPLIT": {
+      "etiket": {
+        "arac": 356,
+        "donanimli_pay": 1.0,
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "alan": {
+        "sayac": {
+          "dolu": 61460,
+          "CIFT_donanimli": 3142,
+          "LAEV_donanimli": 5517,
+          "HUYG_donanimli": 5487,
+          "KALEV_donanimli": 5453
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "kendi_dilimi": {
+        "secim": 1823,
+        "hata": 0,
+        "gecti": true
+      },
+      "sayac": {
+        "eb_yeniden_secim": 0,
+        "gonderim": 61460,
+        "duyurulan_plan": 5498,
+        "en_uzak": 198,
+        "farkindalik": 1433,
+        "sci": 0
+      },
+      "hata": 0,
+      "ornek": [],
+      "keep": {
+        "karar": 5453,
+        "hata": 0,
+        "gecti": true
+      },
+      "split": {
+        "sayac": {
+          "secim": 3142,
+          "kal_ama_es_var": 2553,
+          "tasinan": 638,
+          "yer_yok_kalan": 1915
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "gecti": true
+    },
+    "eslesme": {
+      "uretim_ayni": true,
+      "rota_ayni": true
+    },
+    "gecti": true
+  },
+  "1001": {
+    "ALL-S": {
+      "etiket": {
+        "arac": 220,
+        "donanimli_pay": 1.0,
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "alan": {
+        "sayac": {
+          "dolu": 37477
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "kendi_dilimi": {
+        "secim": 2340,
+        "hata": 0,
+        "gecti": true
+      },
+      "gecti": true
+    },
+    "MIX50": {
+      "etiket": {
+        "arac": 220,
+        "donanimli_pay": 0.4364,
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "alan": {
+        "sayac": {
+          "bos": 20477,
+          "dolu": 16996,
+          "CIFT_donanimli": 415,
+          "LAEV_donanimli": 1537,
+          "HUYG_donanimli": 1527,
+          "KALEV_donanimli": 1530
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "kendi_dilimi": {
+        "secim": 1828,
+        "hata": 0,
+        "gecti": true
+      },
+      "sayac": {
+        "eb_yeniden_secim": 0,
+        "gonderim": 16996,
+        "duyurulan_plan": 1530,
+        "en_uzak": 196,
+        "farkindalik": 897,
+        "sci": 0
+      },
+      "hata": 0,
+      "ornek": [],
+      "keep": {
+        "karar": 1530,
+        "hata": 0,
+        "gecti": true
+      },
+      "split": {
+        "sayac": {
+          "secim": 415,
+          "kal_ama_es_var": 329,
+          "tasinan": 329,
+          "yer_yok_kalan": 0
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "gecti": true
+    },
+    "ALL-SPLIT": {
+      "etiket": {
+        "arac": 220,
+        "donanimli_pay": 1.0,
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "alan": {
+        "sayac": {
+          "dolu": 37474,
+          "CIFT_donanimli": 173,
+          "LAEV_donanimli": 3348,
+          "KALEV_donanimli": 3340,
+          "HUYG_donanimli": 3329
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "kendi_dilimi": {
+        "secim": 384,
+        "hata": 0,
+        "gecti": true
+      },
+      "sayac": {
+        "eb_yeniden_secim": 0,
+        "gonderim": 37474,
+        "duyurulan_plan": 3336,
+        "en_uzak": 194,
+        "farkindalik": 897,
+        "sci": 0
+      },
+      "hata": 0,
+      "ornek": [],
+      "keep": {
+        "karar": 3340,
+        "hata": 0,
+        "gecti": true
+      },
+      "split": {
+        "sayac": {
+          "secim": 173,
+          "kal_ama_es_var": 156,
+          "tasinan": 142,
+          "yer_yok_kalan": 14
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "gecti": true
+    },
+    "eslesme": {
+      "uretim_ayni": true,
+      "rota_ayni": true
+    },
+    "gecti": true
+  },
+  "1002": {
+    "ALL-S": {
+      "etiket": {
+        "arac": 236,
+        "donanimli_pay": 1.0,
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "alan": {
+        "sayac": {
+          "dolu": 41292
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "kendi_dilimi": {
+        "secim": 2604,
+        "hata": 0,
+        "gecti": true
+      },
+      "gecti": true
+    },
+    "MIX50": {
+      "etiket": {
+        "arac": 236,
+        "donanimli_pay": 0.5254,
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "alan": {
+        "sayac": {
+          "bos": 19506,
+          "dolu": 21784,
+          "KALEV_donanimli": 1950,
+          "LAEV_donanimli": 1962,
+          "HUYG_donanimli": 1951,
+          "CIFT_donanimli": 608
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "kendi_dilimi": {
+        "secim": 1963,
+        "hata": 0,
+        "gecti": true
+      },
+      "sayac": {
+        "eb_yeniden_secim": 0,
+        "gonderim": 21784,
+        "duyurulan_plan": 1955,
+        "en_uzak": 198,
+        "farkindalik": 870,
+        "sci": 0
+      },
+      "hata": 0,
+      "ornek": [],
+      "keep": {
+        "karar": 1950,
+        "hata": 0,
+        "gecti": true
+      },
+      "split": {
+        "sayac": {
+          "secim": 608,
+          "kal_ama_es_var": 461,
+          "tasinan": 461,
+          "yer_yok_kalan": 0
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "gecti": true
+    },
+    "ALL-SPLIT": {
+      "etiket": {
+        "arac": 236,
+        "donanimli_pay": 1.0,
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "alan": {
+        "sayac": {
+          "dolu": 41292,
+          "KALEV_donanimli": 3672,
+          "LAEV_donanimli": 3685,
+          "CIFT_donanimli": 331,
+          "HUYG_donanimli": 3669
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "kendi_dilimi": {
+        "secim": 540,
+        "hata": 0,
+        "gecti": true
+      },
+      "sayac": {
+        "eb_yeniden_secim": 0,
+        "gonderim": 41292,
+        "duyurulan_plan": 3676,
+        "en_uzak": 192,
+        "farkindalik": 870,
+        "sci": 0
+      },
+      "hata": 0,
+      "ornek": [],
+      "keep": {
+        "karar": 3672,
+        "hata": 0,
+        "gecti": true
+      },
+      "split": {
+        "sayac": {
+          "secim": 331,
+          "kal_ama_es_var": 277,
+          "tasinan": 242,
+          "yer_yok_kalan": 35
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "gecti": true
+    },
+    "eslesme": {
+      "uretim_ayni": true,
+      "rota_ayni": true
+    },
+    "gecti": true
+  },
+  "1003": {
+    "ALL-S": {
+      "etiket": {
+        "arac": 227,
+        "donanimli_pay": 1.0,
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "alan": {
+        "sayac": {
+          "dolu": 37787
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "kendi_dilimi": {
+        "secim": 2426,
+        "hata": 0,
+        "gecti": true
+      },
+      "gecti": true
+    },
+    "MIX50": {
+      "etiket": {
+        "arac": 227,
+        "donanimli_pay": 0.4846,
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "alan": {
+        "sayac": {
+          "bos": 20158,
+          "dolu": 17626,
+          "CIFT_donanimli": 472,
+          "LAEV_donanimli": 1585,
+          "HUYG_donanimli": 1573,
+          "KALEV_donanimli": 1574
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "kendi_dilimi": {
+        "secim": 1897,
+        "hata": 0,
+        "gecti": true
+      },
+      "sayac": {
+        "eb_yeniden_secim": 0,
+        "gonderim": 17626,
+        "duyurulan_plan": 1580,
+        "en_uzak": 190,
+        "farkindalik": 916,
+        "sci": 0
+      },
+      "hata": 0,
+      "ornek": [],
+      "keep": {
+        "karar": 1574,
+        "hata": 0,
+        "gecti": true
+      },
+      "split": {
+        "sayac": {
+          "secim": 472,
+          "kal_ama_es_var": 370,
+          "tasinan": 370,
+          "yer_yok_kalan": 0
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "gecti": true
+    },
+    "ALL-SPLIT": {
+      "etiket": {
+        "arac": 227,
+        "donanimli_pay": 1.0,
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "alan": {
+        "sayac": {
+          "dolu": 37787,
+          "KALEV_donanimli": 3378,
+          "LAEV_donanimli": 3381,
+          "HUYG_donanimli": 3361,
+          "CIFT_donanimli": 194
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "kendi_dilimi": {
+        "secim": 402,
+        "hata": 0,
+        "gecti": true
+      },
+      "sayac": {
+        "eb_yeniden_secim": 0,
+        "gonderim": 37787,
+        "duyurulan_plan": 3373,
+        "en_uzak": 182,
+        "farkindalik": 916,
+        "sci": 0
+      },
+      "hata": 0,
+      "ornek": [],
+      "keep": {
+        "karar": 3378,
+        "hata": 0,
+        "gecti": true
+      },
+      "split": {
+        "sayac": {
+          "secim": 194,
+          "kal_ama_es_var": 178,
+          "tasinan": 161,
+          "yer_yok_kalan": 17
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "gecti": true
+    },
+    "eslesme": {
+      "uretim_ayni": true,
+      "rota_ayni": true
+    },
+    "gecti": true
+  },
+  "1004": {
+    "ALL-S": {
+      "etiket": {
+        "arac": 222,
+        "donanimli_pay": 1.0,
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "alan": {
+        "sayac": {
+          "dolu": 38734
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "kendi_dilimi": {
+        "secim": 2499,
+        "hata": 0,
+        "gecti": true
+      },
+      "gecti": true
+    },
+    "MIX50": {
+      "etiket": {
+        "arac": 222,
+        "donanimli_pay": 0.545,
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "alan": {
+        "sayac": {
+          "bos": 17430,
+          "dolu": 21296,
+          "CIFT_donanimli": 502,
+          "LAEV_donanimli": 1914,
+          "HUYG_donanimli": 1897,
+          "KALEV_donanimli": 1905
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "kendi_dilimi": {
+        "secim": 1744,
+        "hata": 0,
+        "gecti": true
+      },
+      "sayac": {
+        "eb_yeniden_secim": 0,
+        "gonderim": 21296,
+        "duyurulan_plan": 1903,
+        "en_uzak": 194,
+        "farkindalik": 877,
+        "sci": 0
+      },
+      "hata": 0,
+      "ornek": [],
+      "keep": {
+        "karar": 1905,
+        "hata": 0,
+        "gecti": true
+      },
+      "split": {
+        "sayac": {
+          "secim": 502,
+          "kal_ama_es_var": 409,
+          "tasinan": 409,
+          "yer_yok_kalan": 0
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "gecti": true
+    },
+    "ALL-SPLIT": {
+      "etiket": {
+        "arac": 222,
+        "donanimli_pay": 1.0,
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "alan": {
+        "sayac": {
+          "dolu": 38733,
+          "KALEV_donanimli": 3461,
+          "LAEV_donanimli": 3469,
+          "CIFT_donanimli": 249,
+          "HUYG_donanimli": 3448
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "kendi_dilimi": {
+        "secim": 416,
+        "hata": 0,
+        "gecti": true
+      },
+      "sayac": {
+        "eb_yeniden_secim": 0,
+        "gonderim": 38733,
+        "duyurulan_plan": 3460,
+        "en_uzak": 187,
+        "farkindalik": 877,
+        "sci": 0
+      },
+      "hata": 0,
+      "ornek": [],
+      "keep": {
+        "karar": 3461,
+        "hata": 0,
+        "gecti": true
+      },
+      "split": {
+        "sayac": {
+          "secim": 249,
+          "kal_ama_es_var": 219,
+          "tasinan": 159,
+          "yer_yok_kalan": 60
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "gecti": true
+    },
+    "eslesme": {
+      "uretim_ayni": true,
+      "rota_ayni": true
+    },
+    "gecti": true
+  },
+  "1005": {
+    "ALL-S": {
+      "etiket": {
+        "arac": 226,
+        "donanimli_pay": 1.0,
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "alan": {
+        "sayac": {
+          "dolu": 38304
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "kendi_dilimi": {
+        "secim": 2400,
+        "hata": 0,
+        "gecti": true
+      },
+      "gecti": true
+    },
+    "MIX50": {
+      "etiket": {
+        "arac": 226,
+        "donanimli_pay": 0.4558,
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "alan": {
+        "sayac": {
+          "bos": 20669,
+          "dolu": 17632,
+          "KALEV_donanimli": 1548,
+          "CIFT_donanimli": 486,
+          "LAEV_donanimli": 1558,
+          "HUYG_donanimli": 1542
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "kendi_dilimi": {
+        "secim": 1906,
+        "hata": 0,
+        "gecti": true
+      },
+      "sayac": {
+        "eb_yeniden_secim": 0,
+        "gonderim": 17632,
+        "duyurulan_plan": 1550,
+        "en_uzak": 192,
+        "farkindalik": 829,
+        "sci": 0
+      },
+      "hata": 0,
+      "ornek": [],
+      "keep": {
+        "karar": 1548,
+        "hata": 0,
+        "gecti": true
+      },
+      "split": {
+        "sayac": {
+          "secim": 486,
+          "kal_ama_es_var": 386,
+          "tasinan": 386,
+          "yer_yok_kalan": 0
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "gecti": true
+    },
+    "ALL-SPLIT": {
+      "etiket": {
+        "arac": 226,
+        "donanimli_pay": 1.0,
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "alan": {
+        "sayac": {
+          "dolu": 38292,
+          "CIFT_donanimli": 197,
+          "LAEV_donanimli": 3357,
+          "HUYG_donanimli": 3348,
+          "KALEV_donanimli": 3353
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "kendi_dilimi": {
+        "secim": 413,
+        "hata": 0,
+        "gecti": true
+      },
+      "sayac": {
+        "eb_yeniden_secim": 0,
+        "gonderim": 38292,
+        "duyurulan_plan": 3349,
+        "en_uzak": 191,
+        "farkindalik": 829,
+        "sci": 0
+      },
+      "hata": 0,
+      "ornek": [],
+      "keep": {
+        "karar": 3353,
+        "hata": 0,
+        "gecti": true
+      },
+      "split": {
+        "sayac": {
+          "secim": 197,
+          "kal_ama_es_var": 179,
+          "tasinan": 167,
+          "yer_yok_kalan": 12
+        },
+        "hata": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "gecti": true
+    },
+    "eslesme": {
+      "uretim_ayni": true,
+      "rota_ayni": true
+    },
+    "gecti": true
+  },
+  "gecti": true
+}

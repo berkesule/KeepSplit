@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.o
+*.so
+*.dll
+*.exe
+.DS_Store
+Thumbs.db
+build/
+tmp/
+*.tsv.gz
+*.vec
+*.sca
+*.vci
+*.log

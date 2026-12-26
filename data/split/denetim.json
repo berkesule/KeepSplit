@@ -1,0 +1,468 @@
+{
+  "KALC-861": {
+    "uretim_ayni": true,
+    "rota_ayni": true,
+    "cift": {
+      "sayac": {
+        "secim": 3271,
+        "kal_ama_es_var": 2488,
+        "tasinan": 641,
+        "yer_yok_kalan": 1847
+      },
+      "hata": 0,
+      "ornek": [],
+      "gecti": true
+    },
+    "kal": {
+      "karar": 5504,
+      "hata": 0,
+      "gecti": true
+    },
+    "guc": {
+      "adim": 0,
+      "komsudan_gelen": 0,
+      "en_dusuk_dBm": null,
+      "hata": 0,
+      "ornek": [],
+      "olculen_yayin": 15027,
+      "yayin_gucu_hatasi": 0,
+      "gecti": true
+    },
+    "gecti": true
+  },
+  "KALC-862": {
+    "uretim_ayni": true,
+    "rota_ayni": true,
+    "cift": {
+      "sayac": {
+        "secim": 2849,
+        "kal_ama_es_var": 2191,
+        "tasinan": 607,
+        "yer_yok_kalan": 1584
+      },
+      "hata": 0,
+      "ornek": [],
+      "gecti": true
+    },
+    "kal": {
+      "karar": 5325,
+      "hata": 0,
+      "gecti": true
+    },
+    "guc": {
+      "adim": 0,
+      "komsudan_gelen": 0,
+      "en_dusuk_dBm": null,
+      "hata": 0,
+      "ornek": [],
+      "olculen_yayin": 14417,
+      "yayin_gucu_hatasi": 0,
+      "gecti": true
+    },
+    "gecti": true
+  },
+  "KALC-863": {
+    "uretim_ayni": true,
+    "rota_ayni": true,
+    "cift": {
+      "sayac": {
+        "secim": 2726,
+        "kal_ama_es_var": 2031,
+        "tasinan": 642,
+        "yer_yok_kalan": 1389
+      },
+      "hata": 0,
+      "ornek": [],
+      "gecti": true
+    },
+    "kal": {
+      "karar": 5362,
+      "hata": 0,
+      "gecti": true
+    },
+    "guc": {
+      "adim": 0,
+      "komsudan_gelen": 0,
+      "en_dusuk_dBm": null,
+      "hata": 0,
+      "ornek": [],
+      "olculen_yayin": 14150,
+      "yayin_gucu_hatasi": 0,
+      "gecti": true
+    },
+    "gecti": true
+  },
+  "KALC-864": {
+    "uretim_ayni": true,
+    "rota_ayni": true,
+    "cift": {
+      "sayac": {
+        "secim": 2883,
+        "kal_ama_es_var": 2218,
+        "tasinan": 622,
+        "yer_yok_kalan": 1596
+      },
+      "hata": 0,
+      "ornek": [],
+      "gecti": true
+    },
+    "kal": {
+      "karar": 5382,
+      "hata": 0,
+      "gecti": true
+    },
+    "guc": {
+      "adim": 0,
+      "komsudan_gelen": 0,
+      "en_dusuk_dBm": null,
+      "hata": 0,
+      "ornek": [],
+      "olculen_yayin": 14228,
+      "yayin_gucu_hatasi": 0,
+      "gecti": true
+    },
+    "gecti": true
+  },
+  "KALC-865": {
+    "uretim_ayni": true,
+    "rota_ayni": true,
+    "cift": {
+      "sayac": {
+        "secim": 2788,
+        "kal_ama_es_var": 2093,
+        "tasinan": 685,
+        "yer_yok_kalan": 1408
+      },
+      "hata": 0,
+      "ornek": [],
+      "gecti": true
+    },
+    "kal": {
+      "karar": 5419,
+      "hata": 0,
+      "gecti": true
+    },
+    "guc": {
+      "adim": 0,
+      "komsudan_gelen": 0,
+      "en_dusuk_dBm": null,
+      "hata": 0,
+      "ornek": [],
+      "olculen_yayin": 14196,
+      "yayin_gucu_hatasi": 0,
+      "gecti": true
+    },
+    "gecti": true
+  },
+  "KALC-871": {
+    "uretim_ayni": true,
+    "rota_ayni": true,
+    "cift": {
+      "sayac": {
+        "secim": 146,
+        "kal_ama_es_var": 109,
+        "tasinan": 107,
+        "yer_yok_kalan": 2
+      },
+      "hata": 0,
+      "ornek": [],
+      "gecti": true
+    },
+    "kal": {
+      "karar": 3243,
+      "hata": 0,
+      "gecti": true
+    },
+    "guc": {
+      "adim": 0,
+      "komsudan_gelen": 0,
+      "en_dusuk_dBm": null,
+      "hata": 0,
+      "ornek": [],
+      "olculen_yayin": 8403,
+      "yayin_gucu_hatasi": 0,
+      "gecti": true
+    },
+    "gecti": true
+  },
+  "KALC-872": {
+    "uretim_ayni": true,
+    "rota_ayni": true,
+    "cift": {
+      "sayac": {
+        "secim": 250,
+        "kal_ama_es_var": 206,
+        "tasinan": 169,
+        "yer_yok_kalan": 37
+      },
+      "hata": 0,
+      "ornek": [],
+      "gecti": true
+    },
+    "kal": {
+      "karar": 3605,
+      "hata": 0,
+      "gecti": true
+    },
+    "guc": {
+      "adim": 0,
+      "komsudan_gelen": 0,
+      "en_dusuk_dBm": null,
+      "hata": 0,
+      "ornek": [],
+      "olculen_yayin": 9628,
+      "yayin_gucu_hatasi": 0,
+      "gecti": true
+    },
+    "gecti": true
+  },
+  "KALC-873": {
+    "uretim_ayni": true,
+    "rota_ayni": true,
+    "cift": {
+      "sayac": {
+        "secim": 146,
+        "kal_ama_es_var": 106,
+        "tasinan": 106,
+        "yer_yok_kalan": 0
+      },
+      "hata": 0,
+      "ornek": [],
+      "gecti": true
+    },
+    "kal": {
+      "karar": 3274,
+      "hata": 0,
+      "gecti": true
+    },
+    "guc": {
+      "adim": 0,
+      "komsudan_gelen": 0,
+      "en_dusuk_dBm": null,
+      "hata": 0,
+      "ornek": [],
+      "olculen_yayin": 7973,
+      "yayin_gucu_hatasi": 0,
+      "gecti": true
+    },
+    "gecti": true
+  },
+  "KALC-874": {
+    "uretim_ayni": true,
+    "rota_ayni": true,
+    "cift": {
+      "sayac": {
+        "secim": 258,
+        "kal_ama_es_var": 205,
+        "tasinan": 192,
+        "yer_yok_kalan": 13
+      },
+      "hata": 0,
+      "ornek": [],
+      "gecti": true
+    },
+    "kal": {
+      "karar": 3493,
+      "hata": 0,
+      "gecti": true
+    },
+    "guc": {
+      "adim": 0,
+      "komsudan_gelen": 0,
+      "en_dusuk_dBm": null,
+      "hata": 0,
+      "ornek": [],
+      "olculen_yayin": 9357,
+      "yayin_gucu_hatasi": 0,
+      "gecti": true
+    },
+    "gecti": true
+  },
+  "KALC-875": {
+    "uretim_ayni": true,
+    "rota_ayni": true,
+    "cift": {
+      "sayac": {
+        "secim": 177,
+        "kal_ama_es_var": 150,
+        "tasinan": 129,
+        "yer_yok_kalan": 21
+      },
+      "hata": 0,
+      "ornek": [],
+      "gecti": true
+    },
+    "kal": {
+      "karar": 3324,
+      "hata": 0,
+      "gecti": true
+    },
+    "guc": {
+      "adim": 0,
+      "komsudan_gelen": 0,
+      "en_dusuk_dBm": null,
+      "hata": 0,
+      "ornek": [],
+      "olculen_yayin": 9431,
+      "yayin_gucu_hatasi": 0,
+      "gecti": true
+    },
+    "gecti": true
+  },
+  "KAL-GUC-C-801": {
+    "uretim_ayni": true,
+    "rota_ayni": true,
+    "cift": {
+      "sayac": {
+        "secim": 1958,
+        "kal_ama_es_var": 377,
+        "tasinan": 173,
+        "yer_yok_kalan": 204
+      },
+      "hata": 0,
+      "ornek": [],
+      "gecti": true
+    },
+    "kal": {
+      "karar": 5428,
+      "hata": 0,
+      "gecti": true
+    },
+    "guc": {
+      "adim": 61632,
+      "komsudan_gelen": 61178,
+      "en_dusuk_dBm": 14.1610262765556,
+      "hata": 0,
+      "ornek": [],
+      "olculen_yayin": 14675,
+      "yayin_gucu_hatasi": 0,
+      "gecti": true
+    },
+    "gecti": true
+  },
+  "KAL-GUC-C-802": {
+    "uretim_ayni": true,
+    "rota_ayni": true,
+    "cift": {
+      "sayac": {
+        "secim": 2007,
+        "kal_ama_es_var": 419,
+        "tasinan": 186,
+        "yer_yok_kalan": 233
+      },
+      "hata": 0,
+      "ornek": [],
+      "gecti": true
+    },
+    "kal": {
+      "karar": 5383,
+      "hata": 0,
+      "gecti": true
+    },
+    "guc": {
+      "adim": 61440,
+      "komsudan_gelen": 60962,
+      "en_dusuk_dBm": 14.4244158284996,
+      "hata": 0,
+      "ornek": [],
+      "olculen_yayin": 14674,
+      "yayin_gucu_hatasi": 0,
+      "gecti": true
+    },
+    "gecti": true
+  },
+  "KAL-GUC-C-803": {
+    "uretim_ayni": true,
+    "rota_ayni": true,
+    "cift": {
+      "sayac": {
+        "secim": 2084,
+        "kal_ama_es_var": 419,
+        "tasinan": 189,
+        "yer_yok_kalan": 230
+      },
+      "hata": 0,
+      "ornek": [],
+      "gecti": true
+    },
+    "kal": {
+      "karar": 5415,
+      "hata": 0,
+      "gecti": true
+    },
+    "guc": {
+      "adim": 61391,
+      "komsudan_gelen": 60942,
+      "en_dusuk_dBm": 14.0007601651278,
+      "hata": 0,
+      "ornek": [],
+      "olculen_yayin": 14686,
+      "yayin_gucu_hatasi": 0,
+      "gecti": true
+    },
+    "gecti": true
+  },
+  "KAL-GUC-C-804": {
+    "uretim_ayni": true,
+    "rota_ayni": true,
+    "cift": {
+      "sayac": {
+        "secim": 2023,
+        "kal_ama_es_var": 434,
+        "tasinan": 199,
+        "yer_yok_kalan": 235
+      },
+      "hata": 0,
+      "ornek": [],
+      "gecti": true
+    },
+    "kal": {
+      "karar": 5399,
+      "hata": 0,
+      "gecti": true
+    },
+    "guc": {
+      "adim": 61551,
+      "komsudan_gelen": 61121,
+      "en_dusuk_dBm": 14.2049562539305,
+      "hata": 0,
+      "ornek": [],
+      "olculen_yayin": 14676,
+      "yayin_gucu_hatasi": 0,
+      "gecti": true
+    },
+    "gecti": true
+  },
+  "KAL-GUC-C-805": {
+    "uretim_ayni": true,
+    "rota_ayni": true,
+    "cift": {
+      "sayac": {
+        "secim": 2045,
+        "kal_ama_es_var": 420,
+        "tasinan": 203,
+        "yer_yok_kalan": 217
+      },
+      "hata": 0,
+      "ornek": [],
+      "gecti": true
+    },
+    "kal": {
+      "karar": 5433,
+      "hata": 0,
+      "gecti": true
+    },
+    "guc": {
+      "adim": 61522,
+      "komsudan_gelen": 61077,
+      "en_dusuk_dBm": 14.4713516237368,
+      "hata": 0,
+      "ornek": [],
+      "olculen_yayin": 14684,
+      "yayin_gucu_hatasi": 0,
+      "gecti": true
+    },
+    "gecti": true
+  },
+  "gecti": true
+}

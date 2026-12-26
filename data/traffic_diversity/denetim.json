@@ -1,0 +1,459 @@
+{
+  "861": {
+    "uretim_ayni": true,
+    "ortak_konum": 55877,
+    "konum_farki_m": 0.0,
+    "rota_ayni": true,
+    "wsla99": {
+      "karar": 3956,
+      "kalma_plani": 1595,
+      "kalma_orani": 0.4031850353892821,
+      "kabul": 1562,
+      "yayin": 1561,
+      "baska_yuva": 0,
+      "gec_yuva": 0,
+      "kal_kurali": 0
+    },
+    "kal": {
+      "karar": 3965,
+      "kalma_plani": 3509,
+      "kalma_orani": 0.8849936948297604,
+      "kabul": 3487,
+      "yayin": 3485,
+      "baska_yuva": 0,
+      "gec_yuva": 0,
+      "kal_kurali": 5510
+    },
+    "kal_denetim": {
+      "sayac": {
+        "kal_ackev_es": 5230,
+        "kal_ackev_gec_rapor": 21,
+        "kal_karar": 5251,
+        "kal_rapor_az": 0,
+        "kal_tut": 4593,
+        "kal_yayin_dogru": 4521,
+        "plan": 686,
+        "resel_ilk": 360,
+        "resel_la_geri": 176,
+        "resel_la_tasi": 534,
+        "resel_la_tut": 4531,
+        "yeni_secim": 536
+      },
+      "hata_sayisi": 0,
+      "ornek": []
+    },
+    "wsla99_hata": 0,
+    "gecti": true
+  },
+  "862": {
+    "uretim_ayni": true,
+    "ortak_konum": 54636,
+    "konum_farki_m": 0.0,
+    "rota_ayni": true,
+    "wsla99": {
+      "karar": 3813,
+      "kalma_plani": 1479,
+      "kalma_orani": 0.3878835562549174,
+      "kabul": 1463,
+      "yayin": 1462,
+      "baska_yuva": 0,
+      "gec_yuva": 0,
+      "kal_kurali": 0
+    },
+    "kal": {
+      "karar": 3827,
+      "kalma_plani": 3565,
+      "kalma_orani": 0.9315390645414162,
+      "kabul": 3553,
+      "yayin": 3551,
+      "baska_yuva": 0,
+      "gec_yuva": 0,
+      "kal_kurali": 5335
+    },
+    "kal_denetim": {
+      "sayac": {
+        "kal_ackev_es": 5021,
+        "kal_ackev_gec_rapor": 70,
+        "kal_karar": 5091,
+        "kal_rapor_az": 0,
+        "kal_tut": 4642,
+        "kal_yayin_dogru": 4586,
+        "plan": 472,
+        "resel_ilk": 341,
+        "resel_la_geri": 70,
+        "resel_la_tasi": 415,
+        "resel_la_tut": 4603,
+        "yeni_secim": 411
+      },
+      "hata_sayisi": 0,
+      "ornek": []
+    },
+    "wsla99_hata": 0,
+    "gecti": true
+  },
+  "863": {
+    "uretim_ayni": true,
+    "ortak_konum": 54132,
+    "konum_farki_m": 0.0,
+    "rota_ayni": true,
+    "wsla99": {
+      "karar": 3825,
+      "kalma_plani": 1601,
+      "kalma_orani": 0.41856209150326795,
+      "kabul": 1571,
+      "yayin": 1570,
+      "baska_yuva": 0,
+      "gec_yuva": 0,
+      "kal_kurali": 0
+    },
+    "kal": {
+      "karar": 3832,
+      "kalma_plani": 3555,
+      "kalma_orani": 0.927713987473904,
+      "kabul": 3535,
+      "yayin": 3535,
+      "baska_yuva": 0,
+      "gec_yuva": 0,
+      "kal_kurali": 5387
+    },
+    "kal_denetim": {
+      "sayac": {
+        "kal_ackev_es": 5056,
+        "kal_ackev_gec_rapor": 60,
+        "kal_karar": 5116,
+        "kal_rapor_az": 0,
+        "kal_tut": 4630,
+        "kal_yayin_dogru": 4566,
+        "plan": 504,
+        "resel_ilk": 352,
+        "resel_la_geri": 88,
+        "resel_la_tasi": 437,
+        "resel_la_tut": 4580,
+        "yeni_secim": 440
+      },
+      "hata_sayisi": 0,
+      "ornek": []
+    },
+    "wsla99_hata": 0,
+    "gecti": true
+  },
+  "864": {
+    "uretim_ayni": true,
+    "ortak_konum": 54574,
+    "konum_farki_m": 0.0,
+    "rota_ayni": true,
+    "wsla99": {
+      "karar": 3843,
+      "kalma_plani": 1508,
+      "kalma_orani": 0.3924017694509498,
+      "kabul": 1478,
+      "yayin": 1478,
+      "baska_yuva": 0,
+      "gec_yuva": 0,
+      "kal_kurali": 0
+    },
+    "kal": {
+      "karar": 3857,
+      "kalma_plani": 3571,
+      "kalma_orani": 0.9258491055224267,
+      "kabul": 3561,
+      "yayin": 3560,
+      "baska_yuva": 0,
+      "gec_yuva": 0,
+      "kal_kurali": 5394
+    },
+    "kal_denetim": {
+      "sayac": {
+        "kal_ackev_es": 5087,
+        "kal_ackev_gec_rapor": 61,
+        "kal_karar": 5148,
+        "kal_rapor_az": 0,
+        "kal_tut": 4665,
+        "kal_yayin_dogru": 4608,
+        "plan": 505,
+        "resel_ilk": 348,
+        "resel_la_geri": 74,
+        "resel_la_tasi": 445,
+        "resel_la_tut": 4624,
+        "yeni_secim": 422
+      },
+      "hata_sayisi": 0,
+      "ornek": []
+    },
+    "wsla99_hata": 0,
+    "gecti": true
+  },
+  "865": {
+    "uretim_ayni": true,
+    "ortak_konum": 55130,
+    "konum_farki_m": 0.0,
+    "rota_ayni": true,
+    "wsla99": {
+      "karar": 3844,
+      "kalma_plani": 1528,
+      "kalma_orani": 0.3975026014568158,
+      "kabul": 1500,
+      "yayin": 1497,
+      "baska_yuva": 0,
+      "gec_yuva": 0,
+      "kal_kurali": 0
+    },
+    "kal": {
+      "karar": 3848,
+      "kalma_plani": 3593,
+      "kalma_orani": 0.9337318087318087,
+      "kabul": 3581,
+      "yayin": 3578,
+      "baska_yuva": 0,
+      "gec_yuva": 0,
+      "kal_kurali": 5427
+    },
+    "kal_denetim": {
+      "sayac": {
+        "kal_ackev_es": 5072,
+        "kal_ackev_gec_rapor": 94,
+        "kal_karar": 5166,
+        "kal_rapor_az": 0,
+        "kal_tut": 4751,
+        "kal_yayin_dogru": 4693,
+        "plan": 441,
+        "resel_ilk": 352,
+        "resel_la_geri": 84,
+        "resel_la_tasi": 368,
+        "resel_la_tut": 4706,
+        "yeni_secim": 436
+      },
+      "hata_sayisi": 0,
+      "ornek": []
+    },
+    "wsla99_hata": 0,
+    "gecti": true
+  },
+  "871": {
+    "uretim_ayni": true,
+    "ortak_konum": 32302,
+    "konum_farki_m": 0.0,
+    "rota_ayni": true,
+    "wsla99": {
+      "karar": 2290,
+      "kalma_plani": 913,
+      "kalma_orani": 0.3986899563318777,
+      "kabul": 912,
+      "yayin": 911,
+      "baska_yuva": 0,
+      "gec_yuva": 0,
+      "kal_kurali": 0
+    },
+    "kal": {
+      "karar": 2292,
+      "kalma_plani": 2277,
+      "kalma_orani": 0.993455497382199,
+      "kabul": 2274,
+      "yayin": 2272,
+      "baska_yuva": 0,
+      "gec_yuva": 0,
+      "kal_kurali": 3246
+    },
+    "kal_denetim": {
+      "sayac": {
+        "kal_ackev_es": 3065,
+        "kal_ackev_gec_rapor": 16,
+        "kal_karar": 3081,
+        "kal_rapor_az": 0,
+        "kal_tut": 3036,
+        "kal_yayin_dogru": 3012,
+        "plan": 48,
+        "resel_ilk": 211,
+        "resel_la_tasi": 48,
+        "resel_la_tut": 3018,
+        "yeni_secim": 211
+      },
+      "hata_sayisi": 0,
+      "ornek": []
+    },
+    "wsla99_hata": 0,
+    "gecti": true
+  },
+  "872": {
+    "uretim_ayni": true,
+    "ortak_konum": 36403,
+    "konum_farki_m": 0.0,
+    "rota_ayni": true,
+    "wsla99": {
+      "karar": 2556,
+      "kalma_plani": 986,
+      "kalma_orani": 0.3857589984350548,
+      "kabul": 985,
+      "yayin": 985,
+      "baska_yuva": 0,
+      "gec_yuva": 0,
+      "kal_kurali": 0
+    },
+    "kal": {
+      "karar": 2560,
+      "kalma_plani": 2541,
+      "kalma_orani": 0.992578125,
+      "kabul": 2537,
+      "yayin": 2536,
+      "baska_yuva": 0,
+      "gec_yuva": 0,
+      "kal_kurali": 3602
+    },
+    "kal_denetim": {
+      "sayac": {
+        "kal_ackev_es": 3350,
+        "kal_ackev_gec_rapor": 87,
+        "kal_karar": 3437,
+        "kal_rapor_az": 0,
+        "kal_tut": 3398,
+        "kal_yayin_dogru": 3366,
+        "plan": 46,
+        "resel_ilk": 235,
+        "resel_la_geri": 1,
+        "resel_la_tasi": 44,
+        "resel_la_tut": 3374,
+        "yeni_secim": 236
+      },
+      "hata_sayisi": 0,
+      "ornek": []
+    },
+    "wsla99_hata": 0,
+    "gecti": true
+  },
+  "873": {
+    "uretim_ayni": true,
+    "ortak_konum": 33544,
+    "konum_farki_m": 0.0,
+    "rota_ayni": true,
+    "wsla99": {
+      "karar": 2310,
+      "kalma_plani": 977,
+      "kalma_orani": 0.42294372294372296,
+      "kabul": 975,
+      "yayin": 974,
+      "baska_yuva": 0,
+      "gec_yuva": 0,
+      "kal_kurali": 0
+    },
+    "kal": {
+      "karar": 2309,
+      "kalma_plani": 2299,
+      "kalma_orani": 0.9956691208315288,
+      "kabul": 2298,
+      "yayin": 2298,
+      "baska_yuva": 0,
+      "gec_yuva": 0,
+      "kal_kurali": 3268
+    },
+    "kal_denetim": {
+      "sayac": {
+        "kal_ackev_es": 3080,
+        "kal_ackev_gec_rapor": 24,
+        "kal_karar": 3104,
+        "kal_rapor_az": 0,
+        "kal_tut": 3075,
+        "kal_yayin_dogru": 3051,
+        "plan": 36,
+        "resel_ilk": 215,
+        "resel_la_tasi": 34,
+        "resel_la_tut": 3060,
+        "yeni_secim": 215
+      },
+      "hata_sayisi": 0,
+      "ornek": []
+    },
+    "wsla99_hata": 0,
+    "gecti": true
+  },
+  "874": {
+    "uretim_ayni": true,
+    "ortak_konum": 34108,
+    "konum_farki_m": 0.0,
+    "rota_ayni": true,
+    "wsla99": {
+      "karar": 2511,
+      "kalma_plani": 1015,
+      "kalma_orani": 0.4042214257268021,
+      "kabul": 1013,
+      "yayin": 1011,
+      "baska_yuva": 0,
+      "gec_yuva": 0,
+      "kal_kurali": 0
+    },
+    "kal": {
+      "karar": 2510,
+      "kalma_plani": 2486,
+      "kalma_orani": 0.9904382470119522,
+      "kabul": 2484,
+      "yayin": 2483,
+      "baska_yuva": 0,
+      "gec_yuva": 0,
+      "kal_kurali": 3484
+    },
+    "kal_denetim": {
+      "sayac": {
+        "kal_ackev_es": 3272,
+        "kal_ackev_gec_rapor": 46,
+        "kal_karar": 3318,
+        "kal_rapor_az": 0,
+        "kal_tut": 3276,
+        "kal_yayin_dogru": 3248,
+        "plan": 47,
+        "resel_ilk": 223,
+        "resel_la_tasi": 47,
+        "resel_la_tut": 3260,
+        "yeni_secim": 223
+      },
+      "hata_sayisi": 0,
+      "ornek": []
+    },
+    "wsla99_hata": 0,
+    "gecti": true
+  },
+  "875": {
+    "uretim_ayni": true,
+    "ortak_konum": 33122,
+    "konum_farki_m": 0.0,
+    "rota_ayni": true,
+    "wsla99": {
+      "karar": 2394,
+      "kalma_plani": 922,
+      "kalma_orani": 0.38512949039264827,
+      "kabul": 920,
+      "yayin": 919,
+      "baska_yuva": 0,
+      "gec_yuva": 0,
+      "kal_kurali": 0
+    },
+    "kal": {
+      "karar": 2399,
+      "kalma_plani": 2390,
+      "kalma_orani": 0.9962484368486869,
+      "kabul": 2389,
+      "yayin": 2387,
+      "baska_yuva": 0,
+      "gec_yuva": 0,
+      "kal_kurali": 3322
+    },
+    "kal_denetim": {
+      "sayac": {
+        "kal_ackev_es": 3117,
+        "kal_ackev_gec_rapor": 45,
+        "kal_karar": 3162,
+        "kal_rapor_az": 0,
+        "kal_tut": 3126,
+        "kal_yayin_dogru": 3095,
+        "plan": 42,
+        "resel_ilk": 210,
+        "resel_la_tasi": 42,
+        "resel_la_tut": 3108,
+        "yeni_secim": 210
+      },
+      "hata_sayisi": 0,
+      "ornek": []
+    },
+    "wsla99_hata": 0,
+    "gecti": true
+  },
+  "gecti": true
+}

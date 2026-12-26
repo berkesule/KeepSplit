@@ -1,0 +1,63 @@
+{
+  "841": {
+    "karar": 3887,
+    "kalma_plani": 3556,
+    "kalma_orani": 0.9148443529714433,
+    "kabul": 3544,
+    "yayin": 3543,
+    "baska_yuva": 0,
+    "gec_yuva": 0,
+    "kal_kurali": 0,
+    "uretim_ayni": true,
+    "gecti": true
+  },
+  "842": {
+    "karar": 3928,
+    "kalma_plani": 3579,
+    "kalma_orani": 0.9111507128309573,
+    "kabul": 3562,
+    "yayin": 3559,
+    "baska_yuva": 0,
+    "gec_yuva": 0,
+    "kal_kurali": 0,
+    "uretim_ayni": true,
+    "gecti": true
+  },
+  "843": {
+    "karar": 3916,
+    "kalma_plani": 3572,
+    "kalma_orani": 0.9121552604698672,
+    "kabul": 3553,
+    "yayin": 3550,
+    "baska_yuva": 0,
+    "gec_yuva": 0,
+    "kal_kurali": 0,
+    "uretim_ayni": true,
+    "gecti": true
+  },
+  "844": {
+    "karar": 3893,
+    "kalma_plani": 3535,
+    "kalma_orani": 0.9080400719239661,
+    "kabul": 3521,
+    "yayin": 3519,
+    "baska_yuva": 0,
+    "gec_yuva": 0,
+    "kal_kurali": 0,
+    "uretim_ayni": true,
+    "gecti": true
+  },
+  "845": {
+    "karar": 3936,
+    "kalma_plani": 3635,
+    "kalma_orani": 0.9235264227642277,
+    "kabul": 3624,
+    "yayin": 3623,
+    "baska_yuva": 0,
+    "gec_yuva": 0,
+    "kal_kurali": 0,
+    "uretim_ayni": true,
+    "gecti": true
+  },
+  "gecti": true
+}

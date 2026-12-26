@@ -1,0 +1,68 @@
+[
+ {
+  "vehicle": 1037,
+  "decision_ms": 9177,
+  "ts_ms": 9269,
+  "next_ms": 9369,
+  "first": 0,
+  "next_first": 0,
+  "stay": true,
+  "reports": [
+   [
+    109,
+    113
+   ],
+   [
+    5,
+    7
+   ]
+  ],
+  "final_check": "accepted"
+ },
+ {
+  "vehicle": 1246,
+  "decision_ms": 10740,
+  "ts_ms": 10830,
+  "next_ms": 10889,
+  "first": 2,
+  "next_first": 0,
+  "stay": false,
+  "reports": [
+   [
+    107,
+    113
+   ],
+   [
+    6,
+    7
+   ]
+  ],
+  "final_check": "accepted",
+  "draws": [
+   {
+    "k": 62,
+    "first": 2,
+    "kind": 3,
+    "score": -113.449528394674
+   },
+   {
+    "k": 50,
+    "first": 0,
+    "kind": 2,
+    "score": -130.0
+   },
+   {
+    "k": 36,
+    "first": 2,
+    "kind": 3,
+    "score": -115.693437043891
+   },
+   {
+    "k": 27,
+    "first": 0,
+    "kind": 3,
+    "score": -112.671342665238
+   }
+  ]
+ }
+]
