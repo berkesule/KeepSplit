@@ -1,6 +1,6 @@
 <div align="center">
 
-# KeepSplit: Feedback-Guided Semipersistent Scheduling for Congested C-V2X Mode 4
+# KeepSplit: Feedback-Guided Resource Retention and Reselection in C-V2X Mode 4
 
 [**Berke Bünyamin Süle**](https://github.com/berkesule)
 

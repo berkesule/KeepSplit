@@ -316,7 +316,20 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 .gallery-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 16px;
+  gap: 18px;
+  align-items: stretch;
+}
+.gallery-grid .media-card {
+  margin-top: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.gallery-grid .media-card img {
+  margin: auto 0;
+}
+.gallery-grid .media-card-wide {
+  grid-column: 1 / -1;
 }
 
 .code-box {

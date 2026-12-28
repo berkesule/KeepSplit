@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this codebase, OpenCV2X patches, or protocols in your research, please cite it using the metadata below."
 type: software
-title: "KeepSplit: Feedback-Guided Semipersistent Scheduling for Congested C-V2X Mode 4"
+title: "KeepSplit: Feedback-Guided Resource Retention and Reselection in C-V2X Mode 4"
 version: "1.0.0"
 date-released: "2026-12-28"
 doi: "10.5281/zenodo.25722736"

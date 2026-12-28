@@ -3,33 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>KeepSplit — Feedback-Guided Semipersistent Scheduling for Congested C-V2X Mode 4</title>
+  <title>KeepSplit — Feedback-Guided Resource Retention and Reselection in C-V2X Mode 4</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<nav class="topbar">
-  <div class="topbar-inner">
-    <a class="brand" href="#"><span>C-V2X</span> KeepSplit</a>
-    <div class="nav-links">
-      <a href="#overview">Overview</a>
-      <a href="#method">Method</a>
-      <a href="#results">Results</a>
-      <a href="#gallery">Figures</a>
-      <a href="#reproduce">Reproduce</a>
-      <a href="#bibtex">BibTeX</a>
-    </div>
-  </div>
-</nav>
-
 <header class="hero">
   <div class="container">
     <span class="kicker">C-V2X Mode 4 Sidelink Resource Scheduling</span>
-    <h1>KeepSplit: Feedback-Guided Semipersistent Scheduling for Congested C-V2X Mode 4</h1>
-    <p class="subtitle">Using neighbor reception bitmaps for feedback-guided resource retention (<strong>Keep</strong>), breaking mutually deaf same-slot pairs (<strong>Split</strong>), and addressing congestion control across seven full-simulator OpenCV2X campaigns.</p>
+    <h1>Feedback-Guided Resource Retention and Reselection in C-V2X Mode 4</h1>
+    <p class="subtitle"><strong>KeepSplit:</strong> Using neighbor reception bitmaps for feedback-guided resource retention (<strong>Keep</strong>), breaking mutually deaf same-slot pairs (<strong>Split</strong>), and addressing congestion control across seven full-simulator OpenCV2X campaigns.</p>
     <div class="author">
-      <a href="https://github.com/berkesule" style="color:inherit;text-decoration:none;">Berke Bünyamin Süle</a>
-      <small>Open-Source Code, Pre-Registered Protocols &amp; Reproducible Benchmarks (Manuscript Forthcoming)</small>
+      <a href="https://orcid.org/0009-0000-4145-6694" style="color:inherit;text-decoration:none;">Berke Bünyamin Süle</a>
+      <small>Department of Computer Engineering, Yildiz Technical University</small>
     </div>
     <div class="cta-row">
       <a class="btn btn-primary" href="https://github.com/berkesule/KeepSplit">Code &amp; Protocols</a>
@@ -205,14 +191,14 @@
         <div class="media-cap"><strong>Campaign 2 Paired Comparisons:</strong> Keep outperforms both WSLA99 (+4.67 pp) and matched-rate Fixed (+5.30 pp).</div>
       </div>
       <div class="media-card">
-        <img src="assets/fig-distance-prr.png" alt="Reception by Distance Band" onclick="openLightbox(this.src)">
-        <div class="media-cap"><strong>Reception by Distance Band:</strong> Largest gains appear at 200&ndash;300 m (84.89% &rarr; 95.61%) and extend beyond 300 m.</div>
-      </div>
-      <div class="media-card">
         <img src="assets/fig-losses-replay.png" alt="Overlap Loss Replay" onclick="openLightbox(this.src)">
         <div class="media-cap"><strong>Loss Replay Decomposition:</strong> Keep cuts far-interferer losses from 4.89% to 1.32% and near-interferer losses from 1.33% to 0.27%.</div>
       </div>
-      <div class="media-card">
+      <div class="media-card media-card-wide">
+        <img src="assets/fig-distance-prr.png" alt="Reception by Distance Band" onclick="openLightbox(this.src)">
+        <div class="media-cap"><strong>Reception by Distance Band:</strong> Largest gains appear at 200&ndash;300 m (84.89% &rarr; 95.61%) and extend beyond 300 m.</div>
+      </div>
+      <div class="media-card media-card-wide">
         <img src="assets/fig-cost-cbr-runs.png" alt="CBR and Consecutive Loss Runs" onclick="openLightbox(this.src)">
         <div class="media-cap"><strong>Channel Load &amp; Outage Tail:</strong> Keep raises central CBR by 8 pp and lowers 10-loss runs (1772 &rarr; 381/10<sup>6</sup>) while lengthening rare locked runs.</div>
       </div>
