@@ -5,6 +5,7 @@
 [**Berke Bünyamin Süle**](https://github.com/berkesule)
 
 [![Project Page](https://img.shields.io/badge/Project_Page-GitHub_Pages-0072B2?style=flat-square)](https://berkesule.github.io/KeepSplit/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25722736.svg)](https://doi.org/10.5281/zenodo.25722736)
 [![Simulator](https://img.shields.io/badge/Simulator-OpenCV2X_%7C_OMNeT++_%7C_SUMO-009E73?style=flat-square)](#full-simulator-reproduction)
 [![License: MIT](https://img.shields.io/badge/License-MIT-1B365D?style=flat-square)](./LICENSE)
 
@@ -114,8 +115,9 @@ This project is released under the **MIT License**. See [LICENSE](./LICENSE) for
 ```bibtex
 @article{sule2026keepsplit,
   author  = {S{\"u}le, Berke B{\"u}nyamin},
-  title   = {KeepSplit: Feedback-Guided Semipersistent Scheduling for Congested {C-V2X} Mode 4},
-  journal = {Manuscript under preparation},
-  year    = {2026}
+  title   = {Feedback-Guided Resource Retention and Reselection in {C-V2X} Mode 4},
+  journal = {Manuscript under review},
+  year    = {2026},
+  doi     = {10.5281/zenodo.25722736}
 }
 ```

@@ -3,13 +3,16 @@ message: "If you use this codebase, OpenCV2X patches, or protocols in your resea
 type: software
 title: "KeepSplit: Feedback-Guided Semipersistent Scheduling for Congested C-V2X Mode 4"
 version: "1.0.0"
-date-released: "2026-12-27"
+date-released: "2026-12-28"
+doi: "10.5281/zenodo.25722736"
 license: MIT
 repository-code: "https://github.com/berkesule/KeepSplit"
 url: "https://berkesule.github.io/KeepSplit/"
 authors:
   - family-names: "Süle"
     given-names: "Berke Bünyamin"
+    affiliation: "Yildiz Technical University"
+    orcid: "https://orcid.org/0009-0000-4145-6694"
 keywords:
   - C-V2X
   - Mode 4
@@ -20,9 +23,10 @@ keywords:
   - OpenCV2X
 preferred-citation:
   type: article
-  title: "KeepSplit: Feedback-Guided Semipersistent Scheduling for Congested C-V2X Mode 4"
+  title: "Feedback-Guided Resource Retention and Reselection in C-V2X Mode 4"
   authors:
     - family-names: "Süle"
       given-names: "Berke Bünyamin"
+      orcid: "https://orcid.org/0009-0000-4145-6694"
   year: 2026
-  journal: "Manuscript under preparation"
+  journal: "Manuscript under review"

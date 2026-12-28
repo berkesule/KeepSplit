@@ -13,3 +13,15 @@ tmp/
 *.sca
 *.vci
 *.log
+
+# Local manuscript drafts & compiled PDFs (strictly excluded from GitHub)
+manuscript/
+*.pdf
+*.tex
+*.aux
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.zip
